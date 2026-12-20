@@ -1,0 +1,13 @@
+platform,objective,campaign_days,spend_usd,conversions,revenue_usd,ctr_pct,click_to_conversion_pct,cpc_usd,cost_metric_name,cost_per_conversion_usd,revenue_per_conversion_usd,roas,efficiency_tier
+Google Search,Leads,832,362417.2000,123760,2709343.0300,6.8300,6.7200,0.1970,CPL (cost per lead),2.9300,21.8900,7.4760,Efficient (ROAS >= 2)
+Meta,Leads,1034,338765.8700,22426,472331.8500,1.4270,3.2810,0.4960,CPL (cost per lead),15.1100,21.0600,1.3940,Marginal (ROAS 1-2)
+Snapchat,Leads,539,190573.0800,11306,233088.7100,1.1160,2.2780,0.3840,CPL (cost per lead),16.8600,20.6200,1.2230,Marginal (ROAS 1-2)
+TikTok,Leads,802,279363.1300,15069,326288.8200,1.1560,2.4140,0.4480,CPL (cost per lead),18.5400,21.6500,1.1680,Marginal (ROAS 1-2)
+Google Display,Leads,461,159893.1800,4884,99065.7900,0.8220,1.6300,0.5340,CPL (cost per lead),32.7400,20.2800,0.6200,Loss-making (ROAS < 1)
+LinkedIn,Leads,822,354805.4200,4465,98405.4200,0.7790,3.9070,3.1040,CPL (cost per lead),79.4600,22.0400,0.2770,Loss-making (ROAS < 1)
+Google Search,Sales,1033,456104.7600,86206,7652832.1400,6.7050,3.8030,0.2010,CPA (cost per sale),5.2900,88.7700,16.7790,Efficient (ROAS >= 2)
+Meta,Sales,1217,435805.2800,17248,1167773.9300,1.4250,1.9440,0.4910,CPA (cost per sale),25.2700,67.7000,2.6800,Efficient (ROAS >= 2)
+TikTok,Sales,1015,345124.2400,11161,667572.0300,1.1540,1.4310,0.4420,CPA (cost per sale),30.9200,59.8100,1.9340,Marginal (ROAS 1-2)
+Snapchat,Sales,659,246107.1000,8142,436648.1000,1.1290,1.2290,0.3710,CPA (cost per sale),30.2300,53.6300,1.7740,Marginal (ROAS 1-2)
+Google Display,Sales,547,188873.5100,3280,229439.4200,0.8420,0.8860,0.5100,CPA (cost per sale),57.5800,69.9500,1.2150,Marginal (ROAS 1-2)
+LinkedIn,Sales,982,409141.1500,947,178565.0200,0.7960,0.7130,3.0820,CPA (cost per sale),432.0400,188.5600,0.4360,Loss-making (ROAS < 1)

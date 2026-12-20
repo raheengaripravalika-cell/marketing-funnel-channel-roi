@@ -1,0 +1,7 @@
+# Raw dataset is downloaded, not committed (see data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+
+__pycache__/
+*.pyc
+.DS_Store
